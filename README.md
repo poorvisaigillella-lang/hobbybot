@@ -170,8 +170,10 @@ a persistent disk, otherwise accounts are lost on every restart.
 
 **Render (recommended):**
 1. Push this folder to a GitHub repository.
-2. On render.com: **New → Blueprint**, pick the repository. `render.yaml` sets up the web service, a 1 GB disk
-   at `/data`, the health check and a random `JWT_SECRET_KEY`.
+2. On render.com: **New → Blueprint**, pick the repository. `render.yaml` sets up a **free** web service with
+   the health check and a random `JWT_SECRET_KEY`. On the free plan the site sleeps after 15 idle minutes and
+   its data is wiped on every restart; to keep accounts, switch to the Starter plan with a disk at `/data`
+   (see the comment in `render.yaml`).
 3. Optionally add `TMDB_API_KEY` in the service's *Environment* tab.
 4. When the deploy is green, open the `.onrender.com` address. The first start creates an empty database:
    register a new account. The Library fills itself in the background (series and books in minutes, movies in
