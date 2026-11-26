@@ -1,0 +1,13 @@
+**/node_modules
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/dist
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/.env
+**/server.log
+backend/image_cache
+.git
+.DS_Store

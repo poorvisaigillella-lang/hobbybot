@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Secrets & local data
+.env
+*.db
+
+# Node
+node_modules/
+dist/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Server logs
+server.log
+
+# Downloaded poster cache
+backend/image_cache/
+backend/hobbybot.db-wal
+backend/hobbybot.db-shm
